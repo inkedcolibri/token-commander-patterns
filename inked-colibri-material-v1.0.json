@@ -1,0 +1,905 @@
+{
+"variables": {
+"M3/Schemes/Primary": {
+"type": "color",
+"value": "primary-shades/primary-100",
+"description": "Color variable for M3/Schemes/Primary"
+},
+"M3/Schemes/Surface Tint": {
+"type": "color",
+"value": "primary-shades/primary-100",
+"description": "Color variable for M3/Schemes/Surface Tint"
+},
+"M3/Schemes/On Primary": {
+"type": "color",
+"value": "background-shades/background-100",
+"description": "Color variable for M3/Schemes/On Primary"
+},
+"M3/Schemes/Primary Container": {
+"type": "color",
+"value": "primary-shades/primary-95",
+"description": "Color variable for M3/Schemes/Primary Container"
+},
+"M3/Schemes/On Primary Container": {
+"type": "color",
+"value": "primary-shades/primary-30",
+"description": "Color variable for M3/Schemes/On Primary Container"
+},
+"M3/Schemes/Secondary": {
+"type": "color",
+"value": "secondary-shades/secondary-100",
+"description": "Color variable for M3/Schemes/Secondary"
+},
+"M3/Schemes/On Secondary": {
+"type": "color",
+"value": "background-shades/background-100",
+"description": "Color variable for M3/Schemes/On Secondary"
+},
+"M3/Schemes/Secondary Container": {
+"type": "color",
+"value": "secondary-shades/secondary-95",
+"description": "Color variable for M3/Schemes/Secondary Container"
+},
+"M3/Schemes/On Secondary Container": {
+"type": "color",
+"value": "secondary-shades/secondary-30",
+"description": "Color variable for M3/Schemes/On Secondary Container"
+},
+"M3/Schemes/Tertiary": {
+"type": "color",
+"value": "accent-shades/accent-100",
+"description": "Color variable for M3/Schemes/Tertiary"
+},
+"M3/Schemes/On Tertiary": {
+"type": "color",
+"value": "background-shades/background-100",
+"description": "Color variable for M3/Schemes/On Tertiary"
+},
+"M3/Schemes/Tertiary Container": {
+"type": "color",
+"value": "accent-shades/accent-95",
+"description": "Color variable for M3/Schemes/Tertiary Container"
+},
+"M3/Schemes/On Tertiary Container": {
+"type": "color",
+"value": "accent-shades/accent-30",
+"description": "Color variable for M3/Schemes/On Tertiary Container"
+},
+"M3/Schemes/Background": {
+"type": "color",
+"value": "background-shades/background-100",
+"description": "Color variable for M3/Schemes/Background"
+},
+"M3/Schemes/On Background": {
+"type": "color",
+"value": "text-shades/text-100",
+"description": "Color variable for M3/Schemes/On Background"
+},
+"M3/Schemes/Surface": {
+"type": "color",
+"value": "background-shades/background-100",
+"description": "Color variable for M3/Schemes/Surface"
+},
+"M3/Schemes/On Surface": {
+"type": "color",
+"value": "text-shades/text-100",
+"description": "Color variable for M3/Schemes/On Surface"
+},
+"M3/Schemes/Surface Variant": {
+"type": "color",
+"value": "background-shades/background-95",
+"description": "Color variable for M3/Schemes/Surface Variant"
+},
+"M3/Schemes/On Surface Variant": {
+"type": "color",
+"value": "text-shades/text-30",
+"description": "Color variable for M3/Schemes/On Surface Variant"
+},
+"M3/Schemes/Outline": {
+"type": "color",
+"value": "text-shades/text-50",
+"description": "Color variable for M3/Schemes/Outline"
+},
+"M3/Schemes/Outline Variant": {
+"type": "color",
+"value": "text-shades/text-80",
+"description": "Color variable for M3/Schemes/Outline Variant"
+},
+"M3/Schemes/Shadow": {
+"type": "color",
+"value": "text-shades/text-100",
+"description": "Color variable for M3/Schemes/Shadow"
+},
+"M3/Schemes/Scrim": {
+"type": "color",
+"value": "text-shades/text-100",
+"description": "Color variable for M3/Schemes/Scrim"
+},
+"M3/Schemes/Inverse Surface": {
+"type": "color",
+"value": "text-shades/text-20",
+"description": "Color variable for M3/Schemes/Inverse Surface"
+},
+"M3/Schemes/Inverse On Surface": {
+"type": "color",
+"value": "background-shades/background-95",
+"description": "Color variable for M3/Schemes/Inverse On Surface"
+},
+"M3/Schemes/Inverse Primary": {
+"type": "color",
+"value": "primary-shades/primary-80",
+"description": "Color variable for M3/Schemes/Inverse Primary"
+},
+"M3/Schemes/Primary Fixed": {
+"type": "color",
+"value": "primary-shades/primary-95",
+"description": "Color variable for M3/Schemes/Primary Fixed"
+},
+"M3/Schemes/On Primary Fixed": {
+"type": "color",
+"value": "primary-shades/primary-10",
+"description": "Color variable for M3/Schemes/On Primary Fixed"
+},
+"M3/Schemes/Primary Fixed Dim": {
+"type": "color",
+"value": "primary-shades/primary-80",
+"description": "Color variable for M3/Schemes/Primary Fixed Dim"
+},
+"M3/Schemes/On Primary Fixed Variant": {
+"type": "color",
+"value": "primary-shades/primary-30",
+"description": "Color variable for M3/Schemes/On Primary Fixed Variant"
+},
+"M3/Schemes/Secondary Fixed": {
+"type": "color",
+"value": "secondary-shades/secondary-95",
+"description": "Color variable for M3/Schemes/Secondary Fixed"
+},
+"M3/Schemes/On Secondary Fixed": {
+"type": "color",
+"value": "secondary-shades/secondary-10",
+"description": "Color variable for M3/Schemes/On Secondary Fixed"
+},
+"M3/Schemes/Secondary Fixed Dim": {
+"type": "color",
+"value": "secondary-shades/secondary-80",
+"description": "Color variable for M3/Schemes/Secondary Fixed Dim"
+},
+"M3/Schemes/On Secondary Fixed Variant": {
+"type": "color",
+"value": "secondary-shades/secondary-30",
+"description": "Color variable for M3/Schemes/On Secondary Fixed Variant"
+},
+"M3/Schemes/Tertiary Fixed": {
+"type": "color",
+"value": "accent-shades/accent-95",
+"description": "Color variable for M3/Schemes/Tertiary Fixed"
+},
+"M3/Schemes/On Tertiary Fixed": {
+"type": "color",
+"value": "accent-shades/accent-10",
+"description": "Color variable for M3/Schemes/On Tertiary Fixed"
+},
+"M3/Schemes/Tertiary Fixed Dim": {
+"type": "color",
+"value": "accent-shades/accent-90",
+"description": "Color variable for M3/Schemes/Tertiary Fixed Dim"
+},
+"M3/Schemes/On Tertiary Fixed Variant": {
+"type": "color",
+"value": "accent-shades/accent-30",
+"description": "Color variable for M3/Schemes/On Tertiary Fixed Variant"
+},
+"M3/Schemes/Surface Dim": {
+"type": "color",
+"value": "background-shades/background-85",
+"description": "Color variable for M3/Schemes/Surface Dim"
+},
+"M3/Schemes/Surface Bright": {
+"type": "color",
+"value": "background-shades/background-100",
+"description": "Color variable for M3/Schemes/Surface Bright"
+},
+"M3/Schemes/Surface Container Lowest": {
+"type": "color",
+"value": "background-shades/background-100",
+"description": "Color variable for M3/Schemes/Surface Container Lowest"
+},
+"M3/Schemes/Surface Container Low": {
+"type": "color",
+"value": "background-shades/background-95",
+"description": "Color variable for M3/Schemes/Surface Container Low"
+},
+"M3/Schemes/Surface Container": {
+"type": "color",
+"value": "background-shades/background-95",
+"description": "Color variable for M3/Schemes/Surface Container"
+},
+"M3/Schemes/Surface Container High": {
+"type": "color",
+"value": "background-shades/background-90",
+"description": "Color variable for M3/Schemes/Surface Container High"
+},
+"M3/Schemes/Surface Container Highest": {
+"type": "color",
+"value": "background-shades/background-90",
+"description": "Color variable for M3/Schemes/Surface Container Highest"
+},
+"M3/State Layers/Primary/Opacity-08": {
+"type": "color",
+"value": "primary-alpha/primary-10",
+"description": "Color variable for M3/State Layers/Primary/Opacity-08"
+},
+"M3/State Layers/Primary/Opacity-12": {
+"type": "color",
+"value": "primary-alpha/primary-15",
+"description": "Color variable for M3/State Layers/Primary/Opacity-12"
+},
+"M3/State Layers/Primary/Opacity-16": {
+"type": "color",
+"value": "primary-alpha/primary-20",
+"description": "Color variable for M3/State Layers/Primary/Opacity-16"
+},
+"M3/State Layers/On Primary/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/On Primary/Opacity-08"
+},
+"M3/State Layers/On Primary/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/On Primary/Opacity-12"
+},
+"M3/State Layers/On Primary/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/On Primary/Opacity-16"
+},
+"M3/State Layers/Primary Container/Opacity-08": {
+"type": "color",
+"value": "primary-alpha/primary-10",
+"description": "Color variable for M3/State Layers/Primary Container/Opacity-08"
+},
+"M3/State Layers/Primary Container/Opacity-12": {
+"type": "color",
+"value": "primary-alpha/primary-15",
+"description": "Color variable for M3/State Layers/Primary Container/Opacity-12"
+},
+"M3/State Layers/Primary Container/Opacity-16": {
+"type": "color",
+"value": "primary-alpha/primary-20",
+"description": "Color variable for M3/State Layers/Primary Container/Opacity-16"
+},
+"M3/State Layers/On Primary Container/Opacity-08": {
+"type": "color",
+"value": "primary-alpha/primary-10",
+"description": "Color variable for M3/State Layers/On Primary Container/Opacity-08"
+},
+"M3/State Layers/On Primary Container/Opacity-12": {
+"type": "color",
+"value": "primary-alpha/primary-15",
+"description": "Color variable for M3/State Layers/On Primary Container/Opacity-12"
+},
+"M3/State Layers/On Primary Container/Opacity-16": {
+"type": "color",
+"value": "primary-alpha/primary-20",
+"description": "Color variable for M3/State Layers/On Primary Container/Opacity-16"
+},
+"M3/State Layers/Primary Fixed/Opacity-08": {
+"type": "color",
+"value": "primary-alpha/primary-10",
+"description": "Color variable for M3/State Layers/Primary Fixed/Opacity-08"
+},
+"M3/State Layers/Primary Fixed/Opacity-12": {
+"type": "color",
+"value": "primary-alpha/primary-15",
+"description": "Color variable for M3/State Layers/Primary Fixed/Opacity-12"
+},
+"M3/State Layers/Primary Fixed/Opacity-16": {
+"type": "color",
+"value": "primary-alpha/primary-20",
+"description": "Color variable for M3/State Layers/Primary Fixed/Opacity-16"
+},
+"M3/State Layers/On Primary Fixed/Opacity-08": {
+"type": "color",
+"value": "primary-alpha/primary-10",
+"description": "Color variable for M3/State Layers/On Primary Fixed/Opacity-08"
+},
+"M3/State Layers/On Primary Fixed/Opacity-12": {
+"type": "color",
+"value": "primary-alpha/primary-15",
+"description": "Color variable for M3/State Layers/On Primary Fixed/Opacity-12"
+},
+"M3/State Layers/On Primary Fixed/Opacity-16": {
+"type": "color",
+"value": "primary-alpha/primary-20",
+"description": "Color variable for M3/State Layers/On Primary Fixed/Opacity-16"
+},
+"M3/State Layers/Primary Fixed Dim/Opacity-08": {
+"type": "color",
+"value": "primary-alpha/primary-10",
+"description": "Color variable for M3/State Layers/Primary Fixed Dim/Opacity-08"
+},
+"M3/State Layers/Primary Fixed Dim/Opacity-12": {
+"type": "color",
+"value": "primary-alpha/primary-15",
+"description": "Color variable for M3/State Layers/Primary Fixed Dim/Opacity-12"
+},
+"M3/State Layers/Primary Fixed Dim/Opacity-16": {
+"type": "color",
+"value": "primary-alpha/primary-20",
+"description": "Color variable for M3/State Layers/Primary Fixed Dim/Opacity-16"
+},
+"M3/State Layers/On Primary Fixed Variant/Opacity-08": {
+"type": "color",
+"value": "primary-alpha/primary-10",
+"description": "Color variable for M3/State Layers/On Primary Fixed Variant/Opacity-08"
+},
+"M3/State Layers/On Primary Fixed Variant/Opacity-12": {
+"type": "color",
+"value": "primary-alpha/primary-15",
+"description": "Color variable for M3/State Layers/On Primary Fixed Variant/Opacity-12"
+},
+"M3/State Layers/On Primary Fixed Variant/Opacity-16": {
+"type": "color",
+"value": "primary-alpha/primary-20",
+"description": "Color variable for M3/State Layers/On Primary Fixed Variant/Opacity-16"
+},
+"M3/State Layers/Secondary/Opacity-08": {
+"type": "color",
+"value": "secondary-alpha/secondary-10",
+"description": "Color variable for M3/State Layers/Secondary/Opacity-08"
+},
+"M3/State Layers/Secondary/Opacity-12": {
+"type": "color",
+"value": "secondary-alpha/secondary-15",
+"description": "Color variable for M3/State Layers/Secondary/Opacity-12"
+},
+"M3/State Layers/Secondary/Opacity-16": {
+"type": "color",
+"value": "secondary-alpha/secondary-20",
+"description": "Color variable for M3/State Layers/Secondary/Opacity-16"
+},
+"M3/State Layers/On Secondary/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/On Secondary/Opacity-08"
+},
+"M3/State Layers/On Secondary/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/On Secondary/Opacity-12"
+},
+"M3/State Layers/On Secondary/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/On Secondary/Opacity-16"
+},
+"M3/State Layers/Secondary Container/Opacity-08": {
+"type": "color",
+"value": "secondary-alpha/secondary-10",
+"description": "Color variable for M3/State Layers/Secondary Container/Opacity-08"
+},
+"M3/State Layers/Secondary Container/Opacity-12": {
+"type": "color",
+"value": "secondary-alpha/secondary-15",
+"description": "Color variable for M3/State Layers/Secondary Container/Opacity-12"
+},
+"M3/State Layers/Secondary Container/Opacity-16": {
+"type": "color",
+"value": "secondary-alpha/secondary-20",
+"description": "Color variable for M3/State Layers/Secondary Container/Opacity-16"
+},
+"M3/State Layers/On Secondary Container/Opacity-08": {
+"type": "color",
+"value": "secondary-alpha/secondary-10",
+"description": "Color variable for M3/State Layers/On Secondary Container/Opacity-08"
+},
+"M3/State Layers/On Secondary Container/Opacity-12": {
+"type": "color",
+"value": "secondary-alpha/secondary-15",
+"description": "Color variable for M3/State Layers/On Secondary Container/Opacity-12"
+},
+"M3/State Layers/On Secondary Container/Opacity-16": {
+"type": "color",
+"value": "secondary-alpha/secondary-20",
+"description": "Color variable for M3/State Layers/On Secondary Container/Opacity-16"
+},
+"M3/State Layers/Secondary Fixed/Opacity-08": {
+"type": "color",
+"value": "secondary-alpha/secondary-10",
+"description": "Color variable for M3/State Layers/Secondary Fixed/Opacity-08"
+},
+"M3/State Layers/Secondary Fixed/Opacity-12": {
+"type": "color",
+"value": "secondary-alpha/secondary-15",
+"description": "Color variable for M3/State Layers/Secondary Fixed/Opacity-12"
+},
+"M3/State Layers/Secondary Fixed/Opacity-16": {
+"type": "color",
+"value": "secondary-alpha/secondary-20",
+"description": "Color variable for M3/State Layers/Secondary Fixed/Opacity-16"
+},
+"M3/State Layers/On Secondary Fixed/Opacity-08": {
+"type": "color",
+"value": "secondary-alpha/secondary-10",
+"description": "Color variable for M3/State Layers/On Secondary Fixed/Opacity-08"
+},
+"M3/State Layers/On Secondary Fixed/Opacity-12": {
+"type": "color",
+"value": "secondary-alpha/secondary-15",
+"description": "Color variable for M3/State Layers/On Secondary Fixed/Opacity-12"
+},
+"M3/State Layers/On Secondary Fixed/Opacity-16": {
+"type": "color",
+"value": "secondary-alpha/secondary-20",
+"description": "Color variable for M3/State Layers/On Secondary Fixed/Opacity-16"
+},
+"M3/State Layers/Secondary Fixed Dim/Opacity-08": {
+"type": "color",
+"value": "secondary-alpha/secondary-10",
+"description": "Color variable for M3/State Layers/Secondary Fixed Dim/Opacity-08"
+},
+"M3/State Layers/Secondary Fixed Dim/Opacity-12": {
+"type": "color",
+"value": "secondary-alpha/secondary-15",
+"description": "Color variable for M3/State Layers/Secondary Fixed Dim/Opacity-12"
+},
+"M3/State Layers/Secondary Fixed Dim/Opacity-16": {
+"type": "color",
+"value": "secondary-alpha/secondary-20",
+"description": "Color variable for M3/State Layers/Secondary Fixed Dim/Opacity-16"
+},
+"M3/State Layers/On Secondary Fixed Variant/Opacity-08": {
+"type": "color",
+"value": "secondary-alpha/secondary-10",
+"description": "Color variable for M3/State Layers/On Secondary Fixed Variant/Opacity-08"
+},
+"M3/State Layers/On Secondary Fixed Variant/Opacity-12": {
+"type": "color",
+"value": "secondary-alpha/secondary-15",
+"description": "Color variable for M3/State Layers/On Secondary Fixed Variant/Opacity-12"
+},
+"M3/State Layers/On Secondary Fixed Variant/Opacity-16": {
+"type": "color",
+"value": "secondary-alpha/secondary-20",
+"description": "Color variable for M3/State Layers/On Secondary Fixed Variant/Opacity-16"
+},
+"M3/State Layers/Tertiary/Opacity-08": {
+"type": "color",
+"value": "accent-alpha/accent-10",
+"description": "Color variable for M3/State Layers/Tertiary/Opacity-08"
+},
+"M3/State Layers/Tertiary/Opacity-12": {
+"type": "color",
+"value": "accent-alpha/accent-15",
+"description": "Color variable for M3/State Layers/Tertiary/Opacity-12"
+},
+"M3/State Layers/Tertiary/Opacity-16": {
+"type": "color",
+"value": "accent-alpha/accent-20",
+"description": "Color variable for M3/State Layers/Tertiary/Opacity-16"
+},
+"M3/State Layers/On Tertiary/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/On Tertiary/Opacity-08"
+},
+"M3/State Layers/On Tertiary/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/On Tertiary/Opacity-12"
+},
+"M3/State Layers/On Tertiary/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/On Tertiary/Opacity-16"
+},
+"M3/State Layers/Tertiary Container/Opacity-08": {
+"type": "color",
+"value": "accent-alpha/accent-10",
+"description": "Color variable for M3/State Layers/Tertiary Container/Opacity-08"
+},
+"M3/State Layers/Tertiary Container/Opacity-12": {
+"type": "color",
+"value": "accent-alpha/accent-15",
+"description": "Color variable for M3/State Layers/Tertiary Container/Opacity-12"
+},
+"M3/State Layers/Tertiary Container/Opacity-16": {
+"type": "color",
+"value": "accent-alpha/accent-20",
+"description": "Color variable for M3/State Layers/Tertiary Container/Opacity-16"
+},
+"M3/State Layers/On Tertiary Container/Opacity-08": {
+"type": "color",
+"value": "accent-alpha/accent-10",
+"description": "Color variable for M3/State Layers/On Tertiary Container/Opacity-08"
+},
+"M3/State Layers/On Tertiary Container/Opacity-12": {
+"type": "color",
+"value": "accent-alpha/accent-15",
+"description": "Color variable for M3/State Layers/On Tertiary Container/Opacity-12"
+},
+"M3/State Layers/On Tertiary Container/Opacity-16": {
+"type": "color",
+"value": "accent-alpha/accent-20",
+"description": "Color variable for M3/State Layers/On Tertiary Container/Opacity-16"
+},
+"M3/State Layers/Tertiary Fixed/Opacity-08": {
+"type": "color",
+"value": "accent-alpha/accent-10",
+"description": "Color variable for M3/State Layers/Tertiary Fixed/Opacity-08"
+},
+"M3/State Layers/Tertiary Fixed/Opacity-12": {
+"type": "color",
+"value": "accent-alpha/accent-15",
+"description": "Color variable for M3/State Layers/Tertiary Fixed/Opacity-12"
+},
+"M3/State Layers/Tertiary Fixed/Opacity-16": {
+"type": "color",
+"value": "accent-alpha/accent-20",
+"description": "Color variable for M3/State Layers/Tertiary Fixed/Opacity-16"
+},
+"M3/State Layers/On Tertiary Fixed/Opacity-08": {
+"type": "color",
+"value": "accent-alpha/accent-10",
+"description": "Color variable for M3/State Layers/On Tertiary Fixed/Opacity-08"
+},
+"M3/State Layers/On Tertiary Fixed/Opacity-12": {
+"type": "color",
+"value": "accent-alpha/accent-15",
+"description": "Color variable for M3/State Layers/On Tertiary Fixed/Opacity-12"
+},
+"M3/State Layers/On Tertiary Fixed/Opacity-16": {
+"type": "color",
+"value": "accent-alpha/accent-20",
+"description": "Color variable for M3/State Layers/On Tertiary Fixed/Opacity-16"
+},
+"M3/State Layers/Tertiary Fixed Dim/Opacity-08": {
+"type": "color",
+"value": "accent-alpha/accent-10",
+"description": "Color variable for M3/State Layers/Tertiary Fixed Dim/Opacity-08"
+},
+"M3/State Layers/Tertiary Fixed Dim/Opacity-12": {
+"type": "color",
+"value": "accent-alpha/accent-15",
+"description": "Color variable for M3/State Layers/Tertiary Fixed Dim/Opacity-12"
+},
+"M3/State Layers/Tertiary Fixed Dim/Opacity-16": {
+"type": "color",
+"value": "accent-alpha/accent-20",
+"description": "Color variable for M3/State Layers/Tertiary Fixed Dim/Opacity-16"
+},
+"M3/State Layers/On Tertiary Fixed Variant/Opacity-08": {
+"type": "color",
+"value": "accent-alpha/accent-10",
+"description": "Color variable for M3/State Layers/On Tertiary Fixed Variant/Opacity-08"
+},
+"M3/State Layers/On Tertiary Fixed Variant/Opacity-12": {
+"type": "color",
+"value": "accent-alpha/accent-15",
+"description": "Color variable for M3/State Layers/On Tertiary Fixed Variant/Opacity-12"
+},
+"M3/State Layers/On Tertiary Fixed Variant/Opacity-16": {
+"type": "color",
+"value": "accent-alpha/accent-20",
+"description": "Color variable for M3/State Layers/On Tertiary Fixed Variant/Opacity-16"
+},
+
+"M3/State Layers/Outline/Opacity-08": {
+"type": "color",
+"value": "text-alpha/text-10",
+"description": "Color variable for M3/State Layers/Outline/Opacity-08"
+},
+"M3/State Layers/Outline/Opacity-12": {
+"type": "color",
+"value": "text-alpha/text-15",
+"description": "Color variable for M3/State Layers/Outline/Opacity-12"
+},
+"M3/State Layers/Outline/Opacity-16": {
+"type": "color",
+"value": "text-alpha/text-20",
+"description": "Color variable for M3/State Layers/Outline/Opacity-16"
+},
+"M3/State Layers/Background/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Background/Opacity-08"
+},
+"M3/State Layers/Background/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Background/Opacity-12"
+},
+"M3/State Layers/Background/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Background/Opacity-16"
+},
+"M3/State Layers/On Background/Opacity-08": {
+"type": "color",
+"value": "text-alpha/text-10",
+"description": "Color variable for M3/State Layers/On Background/Opacity-08"
+},
+"M3/State Layers/On Background/Opacity-12": {
+"type": "color",
+"value": "text-alpha/text-15",
+"description": "Color variable for M3/State Layers/On Background/Opacity-12"
+},
+"M3/State Layers/On Background/Opacity-16": {
+"type": "color",
+"value": "text-alpha/text-20",
+"description": "Color variable for M3/State Layers/On Background/Opacity-16"
+},
+"M3/State Layers/Surface/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Surface/Opacity-08"
+},
+"M3/State Layers/Surface/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Surface/Opacity-12"
+},
+"M3/State Layers/Surface/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Surface/Opacity-16"
+},
+"M3/State Layers/On Surface/Opacity-08": {
+"type": "color",
+"value": "text-alpha/text-10",
+"description": "Color variable for M3/State Layers/On Surface/Opacity-08"
+},
+"M3/State Layers/On Surface/Opacity-12": {
+"type": "color",
+"value": "text-alpha/text-15",
+"description": "Color variable for M3/State Layers/On Surface/Opacity-12"
+},
+"M3/State Layers/On Surface/Opacity-16": {
+"type": "color",
+"value": "text-alpha/text-20",
+"description": "Color variable for M3/State Layers/On Surface/Opacity-16"
+},
+"M3/State Layers/Surface Variant/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Surface Variant/Opacity-08"
+},
+"M3/State Layers/Surface Variant/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Surface Variant/Opacity-12"
+},
+"M3/State Layers/Surface Variant/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Surface Variant/Opacity-16"
+},
+"M3/State Layers/On Surface Variant/Opacity-08": {
+"type": "color",
+"value": "text-alpha/text-10",
+"description": "Color variable for M3/State Layers/On Surface Variant/Opacity-08"
+},
+"M3/State Layers/On Surface Variant/Opacity-12": {
+"type": "color",
+"value": "text-alpha/text-15",
+"description": "Color variable for M3/State Layers/On Surface Variant/Opacity-12"
+},
+"M3/State Layers/On Surface Variant/Opacity-16": {
+"type": "color",
+"value": "text-alpha/text-20",
+"description": "Color variable for M3/State Layers/On Surface Variant/Opacity-16"
+},
+"M3/State Layers/Inverse Surface/Opacity-08": {
+"type": "color",
+"value": "text-alpha/text-10",
+"description": "Color variable for M3/State Layers/Inverse Surface/Opacity-08"
+},
+"M3/State Layers/Inverse Surface/Opacity-12": {
+"type": "color",
+"value": "text-alpha/text-15",
+"description": "Color variable for M3/State Layers/Inverse Surface/Opacity-12"
+},
+"M3/State Layers/Inverse Surface/Opacity-16": {
+"type": "color",
+"value": "text-alpha/text-20",
+"description": "Color variable for M3/State Layers/Inverse Surface/Opacity-16"
+},
+"M3/State Layers/Inverse On Surface/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Inverse On Surface/Opacity-08"
+},
+"M3/State Layers/Inverse On Surface/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Inverse On Surface/Opacity-12"
+},
+"M3/State Layers/Inverse On Surface/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Inverse On Surface/Opacity-16"
+},
+"M3/State Layers/Inverse Primary/Opacity-08": {
+"type": "color",
+"value": "primary-alpha/primary-10",
+"description": "Color variable for M3/State Layers/Inverse Primary/Opacity-08"
+},
+"M3/State Layers/Inverse Primary/Opacity-12": {
+"type": "color",
+"value": "primary-alpha/primary-15",
+"description": "Color variable for M3/State Layers/Inverse Primary/Opacity-12"
+},
+"M3/State Layers/Inverse Primary/Opacity-16": {
+"type": "color",
+"value": "primary-alpha/primary-20",
+"description": "Color variable for M3/State Layers/Inverse Primary/Opacity-16"
+},
+"M3/State Layers/Shadow/Opacity-08": {
+"type": "color",
+"value": "text-alpha/text-10",
+"description": "Color variable for M3/State Layers/Shadow/Opacity-08"
+},
+"M3/State Layers/Shadow/Opacity-12": {
+"type": "color",
+"value": "text-alpha/text-15",
+"description": "Color variable for M3/State Layers/Shadow/Opacity-12"
+},
+"M3/State Layers/Shadow/Opacity-16": {
+"type": "color",
+"value": "text-alpha/text-20",
+"description": "Color variable for M3/State Layers/Shadow/Opacity-16"
+},
+"M3/State Layers/Surface Tint/Opacity-08": {
+"type": "color",
+"value": "primary-alpha/primary-10",
+"description": "Color variable for M3/State Layers/Surface Tint/Opacity-08"
+},
+"M3/State Layers/Surface Tint/Opacity-12": {
+"type": "color",
+"value": "primary-alpha/primary-15",
+"description": "Color variable for M3/State Layers/Surface Tint/Opacity-12"
+},
+"M3/State Layers/Surface Tint/Opacity-16": {
+"type": "color",
+"value": "primary-alpha/primary-20",
+"description": "Color variable for M3/State Layers/Surface Tint/Opacity-16"
+},
+"M3/State Layers/Outline Variant/Opacity-08": {
+"type": "color",
+"value": "text-alpha/text-10",
+"description": "Color variable for M3/State Layers/Outline Variant/Opacity-08"
+},
+"M3/State Layers/Outline Variant/Opacity-12": {
+"type": "color",
+"value": "text-alpha/text-15",
+"description": "Color variable for M3/State Layers/Outline Variant/Opacity-12"
+},
+"M3/State Layers/Outline Variant/Opacity-16": {
+"type": "color",
+"value": "text-alpha/text-20",
+"description": "Color variable for M3/State Layers/Outline Variant/Opacity-16"
+},
+"M3/State Layers/Scrim/Opacity-08": {
+"type": "color",
+"value": "text-alpha/text-10",
+"description": "Color variable for M3/State Layers/Scrim/Opacity-08"
+},
+"M3/State Layers/Scrim/Opacity-12": {
+"type": "color",
+"value": "text-alpha/text-15",
+"description": "Color variable for M3/State Layers/Scrim/Opacity-12"
+},
+"M3/State Layers/Scrim/Opacity-16": {
+"type": "color",
+"value": "text-alpha/text-20",
+"description": "Color variable for M3/State Layers/Scrim/Opacity-16"
+},
+"M3/State Layers/Surface Container Highest/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Surface Container Highest/Opacity-08"
+},
+"M3/State Layers/Surface Container Highest/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Surface Container Highest/Opacity-12"
+},
+"M3/State Layers/Surface Container Highest/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Surface Container Highest/Opacity-16"
+},
+"M3/State Layers/Surface Container High/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Surface Container High/Opacity-08"
+},
+"M3/State Layers/Surface Container High/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Surface Container High/Opacity-12"
+},
+"M3/State Layers/Surface Container High/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Surface Container High/Opacity-16"
+},
+"M3/State Layers/Surface Container/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Surface Container/Opacity-08"
+},
+"M3/State Layers/Surface Container/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Surface Container/Opacity-12"
+},
+"M3/State Layers/Surface Container/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Surface Container/Opacity-16"
+},
+"M3/State Layers/Surface Container Low/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Surface Container Low/Opacity-08"
+},
+"M3/State Layers/Surface Container Low/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Surface Container Low/Opacity-12"
+},
+"M3/State Layers/Surface Container Low/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Surface Container Low/Opacity-16"
+},
+"M3/State Layers/Surface Container Lowest/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Surface Container Lowest/Opacity-08"
+},
+"M3/State Layers/Surface Container Lowest/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Surface Container Lowest/Opacity-12"
+},
+"M3/State Layers/Surface Container Lowest/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Surface Container Lowest/Opacity-16"
+},
+"M3/State Layers/Surface Bright/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Surface Bright/Opacity-08"
+},
+"M3/State Layers/Surface Bright/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Surface Bright/Opacity-12"
+},
+"M3/State Layers/Surface Bright/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Surface Bright/Opacity-16"
+},
+"M3/State Layers/Surface Dim/Opacity-08": {
+"type": "color",
+"value": "background-alpha/background-10",
+"description": "Color variable for M3/State Layers/Surface Dim/Opacity-08"
+},
+"M3/State Layers/Surface Dim/Opacity-12": {
+"type": "color",
+"value": "background-alpha/background-15",
+"description": "Color variable for M3/State Layers/Surface Dim/Opacity-12"
+},
+"M3/State Layers/Surface Dim/Opacity-16": {
+"type": "color",
+"value": "background-alpha/background-20",
+"description": "Color variable for M3/State Layers/Surface Dim/Opacity-16"
+}
+}
+}
